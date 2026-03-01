@@ -1,0 +1,31 @@
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Large video files (these belong on a video platform, not git)
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Zip archives
+*.zip
+
+# Large raw photo formats (use JPG or PNG instead)
+*.raw
+*.CR2
+*.NEF
+*.ARW
